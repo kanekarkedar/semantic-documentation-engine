@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE troubleshooting PUBLIC "-//OASIS//DTD DITA Troubleshooting//EN" "troubleshooting.dtd">
+<troubleshooting id="ts_gpu_not_found">
+    <title>Ollama Running Slowly (No GPU Found)</title>
+    <troublebody>
+        <condition>
+            <p>The model responds very slowly and your CPU usage is at 100%.</p>
+        </condition>
+        <troubleSolution>
+            <cause>
+                <p>Ollama is defaulting to CPU mode because it cannot detect your graphics drivers.</p>
+            </cause>
+            <remedy>
+                <steps>
+                    <step><cmd>Ensure you have the latest NVIDIA drivers installed (for Linux/Windows).</cmd></step>
+                    <step><cmd>Restart the Ollama service to re-scan for hardware.</cmd></step>
+                </steps>
+            </remedy>
+        </troubleSolution>
+    </troublebody>
+</troubleshooting>

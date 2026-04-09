@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_managing_models">
+    <title>Managing Local Models</title>
+    <taskbody>
+        <context>Over time, you may need to update or remove models to save disk space.</context>
+        <steps>
+            <step>
+                <cmd>To see all downloaded models, type:</cmd>
+                <info><codeph>ollama list</codeph></info>
+            </step>
+            <step>
+                <cmd>To delete a model you no longer need, type:</cmd>
+                <info><codeph>ollama rm [model-name]</codeph></info>
+            </step>
+        </steps>
+    </taskbody>
+</task>

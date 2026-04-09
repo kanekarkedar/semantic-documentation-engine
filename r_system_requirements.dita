@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="r_system_requirements">
+    <title>System Requirements</title>
+    <refbody>
+        <section>
+            <p>For a smooth experience, ensure your system meets these minimum specs:</p>
+            <ul>
+                <li><b>RAM:</b> 8GB (16GB recommended for 7B models).</li>
+                <li><b>Disk Space:</b> At least 10GB for model storage.</li>
+                <li><b>GPU:</b> NVIDIA GPU or Apple Silicon (M1/M2/M3) for best performance.</li>
+            </ul>
+        </section>
+    </refbody>
+</reference>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_running_first_model">
+    <title>Running Your First Model</title>
+    <taskbody>
+        <steps>
+            <step>
+                <cmd>Type the run command followed by the model name:</cmd>
+                <info><codeph>ollama run llama3</codeph></info>
+            </step>
+            <step>
+                <cmd>Wait for the model weights to download (this may take several minutes).</cmd>
+            </step>
+            <step>
+                <cmd>Once the prompt appears, type a question to interact with the AI.</cmd>
+            </step>
+        </steps>
+    </taskbody>
+</task>

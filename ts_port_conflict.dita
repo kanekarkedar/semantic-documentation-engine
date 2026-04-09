@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE troubleshooting PUBLIC "-//OASIS//DTD DITA Troubleshooting//EN" "troubleshooting.dtd">
+<troubleshooting id="ts_port_conflict">
+    <title>Error: Port 11434 Already in Use</title>
+    <troublebody>
+        <condition>
+            <p>You receive an error stating that the port is already bound when trying to start Ollama.</p>
+        </condition>
+        <troubleSolution>
+            <cause>
+                <p>Another instance of Ollama is already running in the background.</p>
+            </cause>
+            <remedy>
+                <steps>
+                    <step><cmd>Find the process ID: <codeph>lsof -i :11434</codeph></cmd></step>
+                    <step><cmd>Kill the process or restart your terminal app.</cmd></step>
+                </steps>
+            </remedy>
+        </troubleSolution>
+    </troublebody>
+</troubleshooting>

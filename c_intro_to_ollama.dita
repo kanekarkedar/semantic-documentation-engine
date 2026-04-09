@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="c_intro_to_ollama">
+    <title>Introduction to Ollama</title>
+    <conbody>
+        <p>Ollama is an open-source tool that allows you to run large language models (LLMs) locally on your machine. By using the terminal, you can interact with models like Llama 3, Mistral, and Vicuna without relying on cloud services.</p>
+        <p>Running models locally ensures data privacy and allows for development without internet connectivity.</p>
+    </conbody>
+</concept>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="c_api_overview">
+    <title>Ollama Local API</title>
+    <conbody>
+        <p>When Ollama is running in your terminal, it also starts a local server. This server exposes an API on port 11434.</p>
+        <p>Developers can send JSON requests to this port to integrate Ollama's model responses into their own custom applications or web interfaces.</p>
+    </conbody>
+</concept>

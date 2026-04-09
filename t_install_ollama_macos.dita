@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_install_ollama_macos">
+    <title>Installing Ollama on macOS</title>
+    <taskbody>
+        <context>On macOS, you can install Ollama using a direct download or Homebrew.</context>
+        <steps>
+            <step>
+                <cmd>Open your terminal.</cmd>
+            </step>
+            <step>
+                <cmd>Enter the Homebrew command:</cmd>
+                <info><codeph>brew install ollama</codeph></info>
+            </step>
+            <step>
+                <cmd>Launch the application to start the background daemon.</cmd>
+            </step>
+        </steps>
+    </taskbody>
+</task>

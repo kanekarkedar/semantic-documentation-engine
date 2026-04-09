@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="r_cli_commands">
+    <title>Ollama CLI Command Reference</title>
+    <refbody>
+        <table>
+            <tgroup cols="2">
+                <thead>
+                    <row>
+                        <entry>Command</entry>
+                        <entry>Description</entry>
+                    </row>
+                </thead>
+                <tbody>
+                    <row>
+                        <entry><codeph>ollama serve</codeph></entry>
+                        <entry>Start the Ollama server daemon.</entry>
+                    </row>
+                    <row>
+                        <entry><codeph>ollama pull</codeph></entry>
+                        <entry>Download a model without running it.</entry>
+                    </row>
+                    <row>
+                        <entry><codeph>ollama help</codeph></entry>
+                        <entry>Display the help menu.</entry>
+                    </row>
+                </tbody>
+            </tgroup>
+        </table>
+    </refbody>
+</reference>

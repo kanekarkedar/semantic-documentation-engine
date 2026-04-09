@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_install_ollama_linux">
+    <title>Installing Ollama on Linux</title>
+    <taskbody>
+        <context>Use this procedure to install Ollama using the official install script via the terminal.</context>
+        <steps>
+            <step>
+                <cmd>Open your terminal emulator.</cmd>
+            </step>
+            <step>
+                <cmd>Run the following curl command:</cmd>
+                <info><codeph>curl -fsSL https://ollama.com/install.sh | sh</codeph></info>
+            </step>
+            <step>
+                <cmd>Wait for the script to download the binary and set up the Ollama service.</cmd>
+            </step>
+        </steps>
+    </taskbody>
+</task>

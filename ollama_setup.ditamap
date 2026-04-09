@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map>
+    <title>Ollama Terminal Setup Guide</title>
+    
+    <topichead navtitle="Introduction">
+        <topicref href="c_intro_to_ollama.dita"/>
+        <topicref href="r_system_requirements.dita"/>
+    </topichead>
+    
+    <topichead navtitle="Installation">
+        <topicref href="t_install_ollama_linux.dita"/>
+        <topicref href="t_install_ollama_macos.dita"/>
+    </topichead>
+    
+    <topichead navtitle="Getting Started">
+        <topicref href="t_running_first_model.dita"/>
+        <topicref href="t_managing_models.dita"/>
+        <topicref href="r_cli_commands.dita"/>
+    </topichead>
+    
+    <topichead navtitle="Advanced &amp; Troubleshooting">
+        <topicref href="c_api_overview.dita"/>
+        <topicref href="ts_port_conflict.dita"/>
+        <topicref href="ts_gpu_not_found.dita"/>
+    </topichead>
+</map>
