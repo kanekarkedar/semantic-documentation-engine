@@ -1,0 +1,9 @@
+{
+  "id": "install_001",
+  "title": "Installing the CLI Tool",
+  "body": "To install the tool, run 'npm install -g my-dev-tool'. Ensure you have Node.js version 18 or higher.",
+  "metadata": {
+    "version": "1.2.0",
+    "author": "Tech Docs Team"
+  }
+}
